@@ -1,6 +1,6 @@
 
 import { useEffect, useState } from 'react';
-import './ProviderDashboard.css';
+import './providerdashboard.css';
 
 function ProviderDashboard() {
   const [requests, setRequests] = useState(() => {

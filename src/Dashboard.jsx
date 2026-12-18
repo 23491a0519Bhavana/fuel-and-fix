@@ -1,8 +1,8 @@
 
 import { useState, useEffect } from 'react';
 import './Dashboard.css';
-import FuelRequest from './FuelRequest';
-import RepairRequest from './RepairRequest';
+import FuelRequest from './fuelrequest';
+import RepairRequest from './repairrequest';
 
 function Dashboard({ userName, onLogout }) {
   const [currentPage, setCurrentPage] = useState('dashboard');
