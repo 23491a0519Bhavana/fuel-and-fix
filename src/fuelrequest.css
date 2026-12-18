@@ -1,0 +1,109 @@
+
+.fuel-page {
+  min-height: 100vh;
+  background: #f4f6fa;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.fuel-form-card {
+  background: white;
+  width: 100%;
+  max-width: 650px;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.07);
+}
+
+.fuel-back {
+  border: none;
+  background: none;
+  color: #1e3a8a;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.fuel-form-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.fuel-form-heading span {
+  font-size: 42px;
+}
+
+.fuel-form-heading h1 {
+  color: #172554;
+  font-size: 27px;
+  margin: 12px 0;
+}
+
+.fuel-form-heading p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.fuel-form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+
+.fuel-form-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #172554;
+  font-weight: 600;
+}
+
+.fuel-form-card input,
+.fuel-form-card select,
+.fuel-form-card textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d7deea;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  font-family: Arial, sans-serif;
+}
+
+.fuel-form-card input:focus,
+.fuel-form-card select:focus,
+.fuel-form-card textarea:focus {
+  border-color: #f47716;
+}
+
+.fuel-form-card textarea {
+  min-height: 85px;
+  resize: vertical;
+}
+
+.fuel-submit {
+  background: #f47716;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.fuel-submit:hover {
+  background: #d65e08;
+}
+
+@media (max-width: 600px) {
+  .fuel-form-card {
+    padding: 22px;
+  }
+
+  .fuel-form-heading h1 {
+    font-size: 22px;
+  }
+}
