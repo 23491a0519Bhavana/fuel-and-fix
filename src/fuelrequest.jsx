@@ -1,6 +1,6 @@
 
 import { useState } from 'react';
-import './FuelRequest.css';
+import './fuelrequest.css';
 
 function FuelRequest({ onSubmit, onBack }) {
   const [formData, setFormData] = useState({
